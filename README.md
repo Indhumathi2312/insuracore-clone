@@ -73,8 +73,10 @@ A faithful, component-driven **Next.js (App Router)** clone of the [InsuraCore](
 
    Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-3. **Lint & build for production**
+3. **Lint & build static `out/` folder for Netlify**
 
    ```bash
    npm run lint && npm run build
    ```
+
+   This generates the static export in `out/` (configured via `output: "export"` in `next.config.ts` and `netlify.toml`) ready for Netlify drag-and-drop (`app.netlify.com/drop`) or Git-connected deployment.
