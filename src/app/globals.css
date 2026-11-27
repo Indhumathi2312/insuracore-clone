@@ -1,0 +1,225 @@
+@import "tailwindcss";
+
+:root {
+  --color-accent1: #36CE5D;
+  --color-accent2: #016480;
+  --color-accent3: #E9F1F4;
+  --color-accent4: #F7F6F4;
+  --color-accent5: #FFFFFF;
+  --color-accent6: #000000;
+  --color-accent7: #0000001A;
+  --color-accent8: #00000099;
+  --color-accent9: #ffffff4d;
+
+  --radius-s: 6px;
+  --radius-m: 12px;
+  --radius-l: 24px;
+  --radius-xl: 122px;
+
+  --space-xxxs: 6px;
+  --space-xxs: 10px;
+  --space-xs: clamp(14px, calc(10.457px + 0.462vw), 16px);
+  --space-s: clamp(16px, calc(8.915px + 0.924vw), 20px);
+  --space-m: clamp(20px, calc(2.286px + 2.309vw), 30px);
+  --space-l: clamp(20px, calc(-15.427px + 4.619vw), 40px);
+  --space-xl: clamp(40px, calc(-30px + 2vw + 6vh), 60px);
+  --section-padding-default: clamp(20px, calc(16.364px + 1.136vw), 30px);
+  --section-space-y: clamp(48px, calc(20px + 7.5vmin), 128px);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+body {
+  font-family: var(--font-manrope), "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--color-accent6);
+  background-color: var(--color-accent5);
+  font-size: 16px;
+  line-height: 1.4em;
+  overflow-x: clip;
+  max-width: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Signature VamTam organic rounded cutout masks */
+.vamtam-clip-mask-top {
+  -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0),
+    radial-gradient(circle at right bottom, #000 19.5px, #0000 20px),
+    radial-gradient(circle at left bottom, #000 19.5px, #0000 20px),
+    radial-gradient(circle at left top, #0000 24.5px, #000 25px),
+    radial-gradient(circle at right top, #0000 24.5px, #000 25px),
+    linear-gradient(#000 0 0);
+  mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0),
+    radial-gradient(circle at right bottom, #000 19.5px, #0000 20px),
+    radial-gradient(circle at left bottom, #000 19.5px, #0000 20px),
+    radial-gradient(circle at left top, #0000 24.5px, #000 25px),
+    radial-gradient(circle at right top, #0000 24.5px, #000 25px),
+    linear-gradient(#000 0 0);
+  -webkit-mask-position: left 44px top 0, left 25px top 19px, left 25px top 0,
+    right 25px top 0, left 0 bottom 0, right 0 bottom 0, left 7px bottom -1px;
+  mask-position: left 44px top 0, left 25px top 19px, left 25px top 0,
+    right 25px top 0, left 0 bottom 0, right 0 bottom 0, left 7px bottom -1px;
+  -webkit-mask-size: calc(100% - 88px) 100%, calc(100% - 50px) calc(100% - 19px),
+    20px 20px, 20px 20px, 26px 25px, 26px 25px, calc(100% - 14px) 2px;
+  mask-size: calc(100% - 88px) 100%, calc(100% - 50px) calc(100% - 19px),
+    20px 20px, 20px 20px, 26px 25px, 26px 25px, calc(100% - 14px) 2px;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.vamtam-clip-mask-bottom {
+  -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0),
+    radial-gradient(circle at right top, #000 19.5px, #0000 20px),
+    radial-gradient(circle at left top, #000 19.5px, #0000 20px),
+    radial-gradient(circle at left bottom, #0000 24.5px, #000 25px),
+    radial-gradient(circle at right bottom, #0000 24.5px, #000 25px),
+    linear-gradient(#000 0 0);
+  mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0),
+    radial-gradient(circle at right top, #000 19.5px, #0000 20px),
+    radial-gradient(circle at left top, #000 19.5px, #0000 20px),
+    radial-gradient(circle at left bottom, #0000 24.5px, #000 25px),
+    radial-gradient(circle at right bottom, #0000 24.5px, #000 25px),
+    linear-gradient(#000 0 0);
+  -webkit-mask-position: left 44px bottom 0, left 25px bottom 19px,
+    left 25px bottom 0, right 25px bottom 0, left 0 top 0, right 0 top 0,
+    left 7px top -1px;
+  mask-position: left 44px bottom 0, left 25px bottom 19px,
+    left 25px bottom 0, right 25px bottom 0, left 0 top 0, right 0 top 0,
+    left 7px top -1px;
+  -webkit-mask-size: calc(100% - 88px) 100%, calc(100% - 50px) calc(100% - 19px),
+    20px 20px, 20px 20px, 26px 25px, 26px 25px, calc(100% - 14px) 2px;
+  mask-size: calc(100% - 88px) 100%, calc(100% - 50px) calc(100% - 19px),
+    20px 20px, 20px 20px, 26px 25px, 26px 25px, calc(100% - 14px) 2px;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+@media (max-width: 1023px) {
+  .vamtam-clip-mask-top,
+  .vamtam-clip-mask-bottom {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+@layer components {
+  /* InsuraCore Primary Pill Button */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.2em;
+    color: #000000;
+    background-color: #36CE5D;
+    padding: 16px 34px;
+    border-radius: 122px;
+    transition: all 300ms ease;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover,
+  .btn-primary:focus-visible {
+    background-color: #000000;
+    color: #F7F6F4;
+    transform: translate3d(0, -2px, 0);
+  }
+
+  /* InsuraCore Secondary / Phone Pill Button */
+  .btn-pill-ice {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.2em;
+    color: #000000;
+    background-color: #E9F1F4;
+    padding: 14px 28px;
+    border-radius: 122px;
+    transition: all 300ms ease;
+    cursor: pointer;
+  }
+
+  .btn-pill-ice:hover,
+  .btn-pill-ice:focus-visible {
+    background-color: #000000;
+    color: #F7F6F4;
+    transform: translate3d(0, -2px, 0);
+  }
+
+  /* InsuraCore Tertiary Underline Link */
+  .btn-tertiary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.2em;
+    color: #000000;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 2px;
+    transition: gap 220ms ease, color 220ms ease, border-color 220ms ease;
+  }
+
+  .btn-tertiary:hover,
+  .btn-tertiary:focus-visible {
+    gap: 16px;
+  }
+
+  /* Service center card offset shadow */
+  .service-card {
+    box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 0.05);
+    transition: transform 200ms ease, box-shadow 200ms ease;
+  }
+
+  .service-card:hover,
+  .service-card:focus-visible {
+    box-shadow: 6px 6px 20px 0px #36cf5c4d, 6px 6px 0px 0px #36CE5D;
+    transform: translate3d(0, -3px, 0);
+  }
+
+  /* Coverage option card top green offset accent */
+  .coverage-card-body {
+    margin-top: -12px;
+    border: 1px solid #F7F6F4;
+    border-bottom-width: 4px;
+    box-shadow: 0px -15px 0px 0px #36CE5D;
+    transition: border-color 200ms ease;
+  }
+
+  .coverage-card:hover .coverage-card-body {
+    border-color: #36CE5D;
+  }
+}
+
+/* Hotspot pulse ring */
+@keyframes hotspotPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.75);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.75);
+    opacity: 0;
+  }
+}
+
+.hotspot-pulse::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 9999px;
+  border: 2px solid #36CE5D;
+  animation: hotspotPulse 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
